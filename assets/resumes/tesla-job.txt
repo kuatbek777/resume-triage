@@ -1,0 +1,51 @@
+Full job description
+What to Expect
+We are seeking a highly motivated Senior Software Engineer with expertise in server-side and backend development to join our small, high-performing team. You'll build scalable software systems that power the manufacturing of innovative products like vehicles, superchargers, and energy storage solutions. The ideal candidate is passionate about crafting world-class software, has a proven track record in scalable manufacturing systems, and thrives in collaborative environments. Strong software engineering fundamentals, familiarity with manufacturing and controls engineering, excellent communication skills, and experience with technical feedback are essential.
+
+What You'll Do
+Deliver high-quality, maintainable code that addresses real-world manufacturing challenges
+Lead end-to-end projects, from gathering requirements and architectural design through implementation, testing, and production deployment
+Bridge communication gaps between factory floor equipment (e.g., PLCs) and high-level MES (Manufacturing Execution System) services
+Mentor engineers and uphold global standards of excellence in software craftsmanship
+Tackle problems across the stack, from debugging packet loss in PLC communications to ensuring data consistency in large-scale, globally distributed databases
+Prioritize robust, production-critical systems with strong validation, monitoring, and support mechanisms
+Collaborate with cross-functional teams, including Operations, Manufacturing Engineering, Quality, and Supply Chain
+Participate in on-call rotations (no more than once every two months)
+
+What You'll Bring
+Degree in Computer Science, Computer Engineering, Electrical Engineering, or related or equivalent experience
+Minimum 4 years of professional experience (6+ years preferred)
+Proven experience implementing large-scale projects in languages like Go, Java, C++, Rust, or similar
+Strong understanding of backend development fundamentals, including SQL databases, networking, and security
+Basic familiarity with frontend technologies (HTML, JavaScript, CSS) and at least one modern framework (e.g., React, Angular, Svelte) for full-stack integration
+Proficiency in rigorous software development practices, including version control, code reviews, CI/CD pipelines, monitoring, and logging
+Excellent interpersonal communication skills and a demonstrated ability to lead technical initiatives from concept to production
+Familiarity with controls engineering concepts, manufacturing processes, and Programmable Logic Controllers (PLCs). Hands-on experience with Ignition and MES systems is a plus
+
+Compensation and Benefits
+Benefits
+Along with competitive pay, as a full-time Tesla employee, you are eligible for the following benefits at day 1 of hire:
+
+Medical plans > plan options with $0 payroll deduction
+Family-building, fertility, adoption and surrogacy benefits
+Dental (including orthodontic coverage) and vision plans, both have options with a $0 paycheck contribution
+Company Paid (Health Savings Accounts) HSA Contribution when enrolled in the High-Deductible medical plan with HSA
+Healthcare and Dependent Care Flexible Spending Accounts (FSA)
+401(k) with employer match, Employee Stock Purchase Plans, and other financial benefits
+Company paid Basic Life, AD&D
+Short-term and long-term disability insurance (90 day waiting period)
+Employee Assistance Program
+Sick and Vacation time (Flex time for salary positions, Accrued hours for Hourly positions), and Paid Holidays
+Back-up childcare and parenting support resources
+Voluntary benefits to include: critical illness, hospital indemnity, accident insurance, theft & legal services, and pet insurance
+Weight Loss and Tobacco Cessation Programs
+Tesla Babies program
+Commuter benefits
+Employee discounts and perks program
+Expected Compensation
+Software Development Engineer - $126,000 - $189,000/annual salary
++ cash and stock awards + benefits for all levels
+Pay offered may vary depending on multiple individualized factors, including market location, job-related knowledge, skills, and experience. The total compensation package for this position may also include other elements dependent on the position offered. Details of participation in these benefit plans will be provided if an employee receives an offer of employment.
+Tesla is an Equal Opportunity / Affirmative Action employer committed to diversity in the workplace. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, age, national origin, disability, protected veteran status, gender identity or any other factor protected by applicable federal, state or local laws.
+
+Tesla is also committed to working with and providing reasonable accommodations to individuals with disabilities. Please let your recruiter know if you need an accommodation at any point during the interview process.
